@@ -111,7 +111,8 @@ In the same Copilot Space conversation do the following:
    > - The pull request should include updates to existing docs or new templates/checklists as needed.
    > - All documents should be in the `docs/` folder
    > - Add this pull request to the attached issue.
-   > - Add {{login}} as a reviewer for this pull request
+   > - Add a reviewer for this pull request.
+   > - If {{login}} is the pull request author, request review from another collaborator instead.
    > ```
 
 > [!NOTE]
@@ -152,6 +153,9 @@ In the same Copilot Space conversation do the following:
    > ```
 
    <img width="40%" alt="check-open-prs" src="https://github.com/Suganya-Prabakaran/skills-scale-institutional-knowledge-using-copilot-spaces/blob/main/.github/images/check-open-prs-3.png?raw=true" />
+
+> [!NOTE]
+> GitHub does not allow requesting a review from the pull request author. If you authored the PR, request review from a different collaborator.
 
 > [!NOTE]
 > The Copilot Cloud Agent typically takes 5-15 minutes to complete the work. If you want to track the work that the Copilot Cloud Agent is doing from within the pull request, click **View session** <img width="10%" alt="view-session" src="https://github.com/Suganya-Prabakaran/skills-scale-institutional-knowledge-using-copilot-spaces/blob/main/.github/images/view-session.png?raw=true" /> to watch the progress if desired.
